@@ -1,13 +1,12 @@
 <template>
   <section class="border-theme bg-primary">
-    <div class="mx-auto max-w-5xl px-4 py-20 sm:px-6 sm:py-24">
+    <div class="mx-auto max-w-5xl px-4 py-20 sm:px-6 sm:py-24 split-paragraphs">
       <p class="text-sm font-medium uppercase tracking-wide text-primary">Senior full-stack engineer</p>
       <h1 class="mt-4 max-w-3xl text-4xl font-bold tracking-tight text-primary sm:text-5xl">
-        I ship reliable web products end to end—clear ownership, measurable outcomes.
+        Building and modernizing enterprise applications through fullstack engineering, performance optimization, and thoughtful technical decisions.
       </h1>
       <p class="mt-6 max-w-2xl text-lg leading-relaxed text-primary">
-        Full-stack delivery across modern TypeScript ecosystems: thoughtful API design, performant frontends,
-        solid DevOps habits, and the judgment to trade off scope when deadlines matter.
+        {{ "Senior Fullstack Software Engineer with 8+ years of experience across Java, Spring Boot, Vue.js, TypeScript, Python, and relational databases.\nCurrently collaborating with an international engineering team on data-intensive applications." }}
       </p>
       <div class="mt-10 flex flex-wrap gap-4">
         <a
@@ -26,3 +25,14 @@
     </div>
   </section>
 </template>
+
+<style scoped>
+.split-paragraphs {
+  /* Forces the browser to render actual \n line breaks */
+  white-space: pre-line; 
+  
+  /* Optional: Adjust line-height to make them look like distinct paragraphs */
+  line-height: 1.8; 
+}
+
+</style>

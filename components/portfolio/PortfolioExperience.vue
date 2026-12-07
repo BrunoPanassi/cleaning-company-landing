@@ -11,12 +11,19 @@
             </div>
             <p class="text-sm text-primary">{{ role.period }}</p>
           </div>
+          <p class="mt-4 space-y-2 text-secondary">
+            {{ role.description }}
+          </p>
           <ul class="mt-4 space-y-2 text-sm leading-relaxed text-primary">
             <li v-for="bullet in role.bullets" :key="bullet" class="flex gap-2">
               <span class="text-primary" aria-hidden="true">—</span>
               <span>{{ bullet }}</span>
             </li>
           </ul>
+          <p class="mt-4 space-y-2 text-sm leading-relaxed text-primary">
+            <strong>Engineering focus: </strong>
+            <span>{{ role.focus }}</span>
+          </p>
         </li>
       </ol>
     </div>
@@ -30,55 +37,59 @@ const roles = [
     title: 'Senior Full-Stack Engineer',
     company: 'Turing',
     period: '2026 — Present',
+    description: 'Contributed to the development and modernization of a data-intensive medical research platform using Vue.js, Python, Flask, and PostgreSQL.',
     bullets: [
-      'Refactor one legacy data science project made in Vue.js, by fixing existing bugs and delivering new features',
-      'The project were mixing components structures like Options API with Composition API, and Pinia with Vuex, the first huge mission was to adapt just one component structure and one state management pattern',
-      'Redo the authentication system by centralizing it with new roles and permissions, while still working the old roles through retro-compatibility',
-      'Increase performance when data tables were handling too many data by choosing the right components',
-      'Improve usability by creating new functionalities to screens like shortcuts to view more data of a unique cell and copy values of columns',
-      'Modernizing and maintaining a legacy Vue.js application while improving code consistency and maintainability',
-      'Contributing to database performance improvements in a data-intensive application',
-      'Evolving authentication and authorization mechanisms to support new roles and permissions while maintaining backward compatibility',
-      'Implementing complex filtering capabilities for medical research data, considering query performance and existing application behavior',
-      'Developing application documentation capabilities while preserving usability and integration with the existing interface',
-      'Collaborating with engineers from different countries to deliver and maintain production features'
+      'Work across frontend, backend, and database layers within a three-developer international engineering team.',
+      'Evolve authentication and authorization mechanisms to support new roles and permissions while preserving compatibility with existing access rules.',
+      'Develop advanced search filters for medical research data, considering query performance and existing application behavior.',
+      'Build integrated documentation capabilities that help users understand application features without disrupting established workflows.',
+      'Improve frontend maintainability and usability by refactoring legacy Vue components and addressing performance issues.',
+      'Created technical documentation about the entire application and their apps, with the purpose of feeding AI Agents'
     ],
+    focus: 'Front-end focus, interface modernization, data engineering, bugs fixing and performance improvement',
   },
   {
     id: '2',
     title: 'Mid Full-Stack Developer',
     company: 'Jtech/Veolia',
     period: '2022 — 2026',
+    description: 'Contributed to the modernization of an enterprise application originally developed in Java, helping transition existing functionality to a Vue 3 frontend.',
     bullets: [
-      'Helped the team to solve bugs on the new repagination application project maded in Vue.js, Quasar, Spring Boot and Postgre/SQL',
-      'Responsible for solving bugs and developing new features especially on the front-end side of the repagination on the web application project',
-      'Developed new features that was first identified as bugs, then discussed with analysts for the task requirements',
-      'Lead and developed one major task crucial for the attendance of the application, through WebSocket API and Vuex State Management',
-      'Developed major features to the new interface requested by dozens of customers. Reviewed code of coworkers on the team',
-      'Started to use JUnit creating new tests to improve the quality of the code refactored',
+      'Participated in the migration and modernization of frontend functionality while preserving existing business workflows.',
+      'Worked with Vue 3 components using both Options API and Composition API',
+      'Took a leading role in investigating and resolving frontend bugs during application evolution',
+      'Migrated a WebSocket-based customer service workflow to the modernized frontend, enabling real-time notifications for incoming customer interactions',
+      'Collaborated on frontend and backend integration to maintain the continuity of customer service operations',
     ],
+    focus: 'Legacy systems, interface modernization, front-end focus, and relational databases',
   },
   {
     id: '3',
     title: 'Mid Full-Stack Developer',
     company: 'Solinftec',
     period: '2021 — 2022',
+    description: 'Contributed to the development of agricultural automation solutions, working across frontend, backend, and database layers with Java, Spring Boot, Vue.js, TypeScript, and Oracle PL/SQL.',
     bullets: [
-      'Joined a new harvest automation project to remake the system in Vue.js, using Typescript, Vuetify, Spring Boot, Oracle PL/SQL',
-      'Developed a feature that was able to one client send another truck to another client to make the harvest if they need so, using Observable on Vue.js to view the data on real time, and procedures on Oracle PL/SQL for the business model.',
-      'Developed endpoints of the REST API and partipated on code reviews of the coworkers on the project.'
+      'Participated in the development of an agricultural automation platform, including REST API implementation and discussions about business requirements.',
+      'Developed functionality that allowed users to monitor harvesting information and switch between different locations through the application interface.',
+      'Combined Oracle PL/SQL procedures with reactive frontend updates using Vue.js and Observables.',
+      'Collaborated with other developers through code reviews and feature development'
     ],
+    focus: 'Business logic, reactive applications, REST API development, and relational databases.'
   },
   {
     id: '4',  
     title: 'Junior Full-Stack Developer',
     company: 'FMX',
     period: '2018 — 2021',
+    description: 'Worked on the maintenance and evolution of three legacy enterprise applications across different business domains, contributing to frontend, backend, and database development.',
     bullets: [
-      'Solved bugs and released new features on car rent, bovine tract automation and real state construction web applications using Vue.js, Vuetify, Spring Boot, SQL Serverand PostgreSQL',
-      'Led the team on solving bugs on the car rent project.',    
-      'On the last project, was made a executable in Python to convert a spreadsheet into a text file. which later would be used on the project, in the end of every month. This task was performed manually and lasted at leats 4 hours to execute, after the executable created, it started to last 10 seconds to execute the same task, which takes 0,07% of the time that was taken to be executed'
+      'Investigated and resolved issues in existing applications while implementing new business features.',
+      'Worked as the sole developer on the final assigned project, communicating directly with the customer to understand requirements and deliver solutions.',    
+      'Developed a Python automation that transformed spreadsheet data into a structured text file required by an existing business process.',
+      'Reduced a recurring manual task from approximately 4–6 hours to 10–60 seconds through automation.'
     ],
+    focus: 'Legacy systems, process automation, customer collaboration, and measurable operational improvements.'
   },
 ] as const
 </script>

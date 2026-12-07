@@ -3,7 +3,7 @@
     <div class="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
       <h2 class="text-2xl font-bold tracking-tight text-primary">At a glance</h2>
       <div class="mt-8 grid gap-10 lg:grid-cols-3">
-        <div class="lg:col-span-2">
+        <div class="lg:col-span-2 split-paragraphs">
           <p class="text-lg leading-relaxed text-primary">
             {{ summary }}
           </p>
@@ -27,7 +27,7 @@
 
 <script setup lang="ts">
 const summary =
-  'Experienced senior full-stack developer with a track record of owning features from discovery through production: aligning stakeholders, implementing maintainable systems, and operating them with observability and care. Comfortable leading technical direction without unnecessary complexity.'
+  "I build, modernize, and maintain enterprise applications, with a focus on solving complex engineering problems, improving performance, and delivering maintainable software.\nWith 8+ years of experience across frontend, backend, and database development, I've worked on legacy system modernization, real-time applications, authentication and authorization, process automation, and data-intensive platforms.\nCurrently working with an international engineering team, I contribute to the evolution of a medical research platform using Vue.js, Python, Flask, and PostgreSQL.\nMy core technical expertise includes Java, Spring Boot, Vue.js, TypeScript, Python, and relational databases."
 
 const proofPoints = [
   'Delivers vertical slices: data model, APIs, UI, deployment, and monitoring hooks when needed.',
@@ -43,3 +43,13 @@ const focusAreas = [
   'CI/CD, cloud primitives, security hygiene',
 ] as const
 </script>
+
+<style scoped>
+.split-paragraphs {
+  /* Forces the browser to render actual \n line breaks */
+  white-space: pre-line; 
+  
+  /* Optional: Adjust line-height to make them look like distinct paragraphs */
+  line-height: 1.8; 
+}
+</style>
